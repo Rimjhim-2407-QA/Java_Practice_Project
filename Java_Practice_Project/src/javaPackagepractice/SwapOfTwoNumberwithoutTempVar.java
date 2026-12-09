@@ -12,7 +12,7 @@ public class SwapOfTwoNumberwithoutTempVar {
 		
 		a = a+b; //50
 		b = a-b; //20
-		a = a-b; //30 
+		a = a-b; //30 11
 		
 		System.out.println("after swapping a: " +a);
 		System.out.println("after swapping b: " +b);
