@@ -1,5 +1,6 @@
 package javaPackagepractice;
-
+ 
+//Swapping of two number using temporary variable.
 public class SwapOfTwoNumberSol1 {
 	public static void main(String[] args) {
 		
@@ -12,7 +13,7 @@ public class SwapOfTwoNumberSol1 {
 		
 		temp = a;
 		a = b;
-		b= temp;
+		b= temp; 
 		
 		System.out.println("after swapping a: " +a);
 		System.out.println("after swapping b: " +b);
